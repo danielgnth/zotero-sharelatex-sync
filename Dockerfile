@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Base image is pinned by digest; Dependabot keeps tag and digest up to date.
-FROM oven/bun:1.3.14-alpine@sha256:5acc90a93e91ff07bf72aa90a7c9f0fa189765aec90b47bdbf2152d2196383c0
+FROM oven/bun:1.4.5-alpine@sha256:da816670775f4c2b4e990b6b1847cf5540dcdc721a42033dd331ce7a88ba6a3b
 
 # git talks to the ShareLaTeX git bridge; tini reaps git's child processes and forwards signals.
 # `apk upgrade` pulls security fixes the base image does not have yet (e.g. OpenSSL); package
